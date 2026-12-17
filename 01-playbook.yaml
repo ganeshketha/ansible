@@ -1,0 +1,8 @@
+- name: ping the server 
+  hosts: 172.31.20.214
+
+  tasks: 
+  - name: ping the server
+    ping:
+    
+
