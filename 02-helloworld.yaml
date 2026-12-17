@@ -1,0 +1,6 @@
+- name: demo on debug
+  hosts: 172.31.20.214
+  tasks:
+  - name: hello world
+    debug:
+      msg: "Hello Ansible!"
