@@ -1,5 +1,5 @@
 - name: demo on debug
-  hosts: 172.31.20.214
+  hosts: node
   tasks:
   - name: hello world
     debug:
