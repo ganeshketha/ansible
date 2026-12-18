@@ -12,6 +12,6 @@
   tasks: 
   - name: print name
     vars:
-      COURSE: "I am from play level"
+      COURSE: "I am from task level"
     debug:
       msg: "Hello {{ COURSE }}"
