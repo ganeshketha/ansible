@@ -4,7 +4,7 @@
   tasks:
   - name: print names
     debug:
-      msg: "Hi {{ ganesh }}" # item is reserved special variable
+      msg: "Hi {{ item }}" # item is reserved special variable
     loop:
     - Ramesh
     - Raheem
