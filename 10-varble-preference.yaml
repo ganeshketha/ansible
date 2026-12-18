@@ -1,0 +1,17 @@
+- name: variable preference
+  hosts: node
+  #connection: local
+  vars:
+    COURSE: "I am from play level"
+  vars_files:
+  - course.yaml
+  vars_prompt: 
+    - name: COURSE
+      prompt: "Please enter coursename"
+      private: false
+  tasks: 
+  - name: print name
+    vars:
+      COURSE: "I am from play level"
+    debug:
+      msg: "Hello {{ COURSE }}"
