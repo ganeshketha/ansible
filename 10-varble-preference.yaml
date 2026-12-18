@@ -2,7 +2,7 @@
   hosts: node
   #connection: local
   vars:
-    COURSE: "I am from play level"
+    # COURSE: "I am from play level"
   # vars_files:
   # - course.yaml
   # vars_prompt: 
